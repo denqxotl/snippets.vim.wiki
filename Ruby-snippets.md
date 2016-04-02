@@ -288,3 +288,6 @@ if ${1}
 else
 end
 ```
+
+**cid**
+params[:${1}_id]
